@@ -1,3 +1,3 @@
-[Agents](/Agent-A)
+[Agents](./Agent-A)
 
-[Interfaces](/Agent-A)
+[Interfaces](./Agent-A)
