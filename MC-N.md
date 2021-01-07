@@ -17,4 +17,4 @@ return action abest with highest average score vTable[a]
 >Description: Starting from state s advanced by a, a random rollout is performed where each player performs random actions until game is over or maximum rollout depth rDepth is reached. The score tuple of the rollout state newSob is returned and the average over all iterations is taken. 
  
 ## References
-
+@Tez90
